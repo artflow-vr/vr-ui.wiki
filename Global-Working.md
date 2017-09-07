@@ -1,0 +1,1 @@
+The **VRUI** library is based on the [Android Layout System](https://developer.android.com/guide/topics/ui/declaring-layout.html)
