@@ -3,6 +3,7 @@
   * **In-Depth**
     * [[In-Depth Introduction]]
     * [[Style Properties]]
+    * [[Element]]
     * [[Views]]
         * [[ImageButton]]
         * [[SliderView]]
