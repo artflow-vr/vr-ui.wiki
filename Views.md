@@ -4,7 +4,7 @@ Every view inherits from **ElementView**, allowing each of them to possess some 
 
 # Class In Depth
 
-Below are listed the attributes and methods of all views, thanks to **ElementView**. You can modify them as you want. However, it is not advised to modify any field beginning with an underscore (e.g: `_myField`). You **must** also use *setters* if they exist, they may do some preprocessing.
+Below are listed the attributes and methods of all views. You can modify them as you want. However, it is not advised to modify any field beginning with an underscore (e.g: `_myField`). You **must** also use *setters* if they exist, as they may do some preprocessing.
 
 ## Object method
 
