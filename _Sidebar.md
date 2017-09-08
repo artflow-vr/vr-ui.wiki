@@ -13,4 +13,3 @@
         * [[VerticalLayout]]
         * [[HorizontalLayout]]
         * [[GridLayout]]
-    * [[Events]]
