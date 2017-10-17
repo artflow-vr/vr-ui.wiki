@@ -3,7 +3,7 @@
 The below list is an exhaustive list of every style properties that you can change without digging in internal code:
 * width: width (between **0.0** and **1.0**) relative to parent.
 * height: height (between **0.0** and **1.0**) relative to parent.
-* aspectRatio: conserve the aspect ratio of the element, using either the **width** or the **height**.
+* aspectRatio: floating value that keeps the aspect ratio of the element, using either the **width** or the **height**. For instance, if you provide a height, and a value of **0.5** for the aspect ratio, the **width** will be **height * 0.5**
 * padding: object with `top`, `bottom`, `left`, `right`. Each sub-property should be between **0.0** and **0.49**. 
 * margin: object with `top`, `bottom`, `left`, `right`. Each sub-property should be between **0.0** and **0.49**. 
 * position: horizontal position of the element. Choose between `left`, `right`, or `center`.
